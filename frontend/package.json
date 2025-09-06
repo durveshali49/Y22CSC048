@@ -1,0 +1,25 @@
+{
+  "name": "url-shortener-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --port 3000"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^5.14.0",
+    "@mui/material": "^5.14.9",
+    "axios": "^1.6.7",
+    "logging-middleware": "file:../LoggingMiddleware",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.17.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.1.0",
+    "vite": "^5.1.0"
+  }
+}
